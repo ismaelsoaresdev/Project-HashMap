@@ -1,0 +1,6 @@
+export class HashSetNode {
+  constructor(key, nextNode = null) {
+    this.key = key;
+    this.nextNode = nextNode;
+  }
+}
